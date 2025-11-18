@@ -1,10 +1,13 @@
 using UnityEngine;
+using UnityEngine.UIElements;
 
 [RequireComponent(typeof(PlayerController))]
 [RequireComponent(typeof(PlayerHealth))]
 public class Player : MonoBehaviour
 {
     public static Player Instance { get; private set; }
+
+    public PlayerData data;
 
     public PlayerController Controller { get; private set; }
     public PlayerHealth Health { get; private set; }
@@ -26,8 +29,12 @@ public class Player : MonoBehaviour
 
     private void Start()
     {
+        Controller.SetMoveSpeed(data.moveSpeed);
+
+        Health.OnDeath += HandlePlayerDeath;
+        Health.OnHealthChanged += HandleHealthChanged;
+
         ChangeState(new IdleState());
-        Health.OnDeath += HandleDeath;
     }
 
     private void Update()
@@ -42,16 +49,45 @@ public class Player : MonoBehaviour
         currentState?.OnEnter(this);
     }
 
-    private void HandleDeath(Health h)
+    private void HandlePlayerDeath(HealthManager h)
     {
-        Debug.Log("Jugador ha muerto");
         GameManager.Instance.ChangeState(GameManager.GameState.Lose);
+    }
+
+    private void HandleHealthChanged(float percentage)
+    {
+        // Actualizar UI 
     }
 
     private void OnDestroy()
     {
         if (Health != null)
-            Health.OnDeath -= HandleDeath;
+        {
+            Health.OnDeath -= HandlePlayerDeath;
+            Health.OnHealthChanged -= HandleHealthChanged;
+        }
+    }
+
+    public PlayerMemento CreateMemento()
+    {
+        return new PlayerMemento
+        {
+            position = transform.position,
+            health = Health.CurrentHealth,
+            equippedWeaponName = data.equippedWeaponName,
+            level = data.level,
+            experience = data.experience
+        };
+    }
+
+    public void RestoreMemento(PlayerMemento m)
+    {
+        transform.position = m.position;
+        Health.SetCurrentHealth(m.health);
+
+        data.equippedWeaponName = m.equippedWeaponName;
+        data.level = m.level;
+        data.experience = m.experience;
     }
 }
 

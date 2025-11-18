@@ -21,7 +21,7 @@ public class Enemy : MonoBehaviour
         movement.Init(typeData.moveSpeed);
     }
 
-    private void HandleDeath(Health h)
+    private void HandleDeath(HealthManager h)
     {
         Debug.Log("[Enemy] destruido");
     }

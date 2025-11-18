@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 946365581813020132}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.5, z: 0}
+  m_LocalPosition: {x: 0, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -57,7 +57,7 @@ Transform:
   m_GameObject: {fileID: 2229793827712512718}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -3.59285, y: -9.42117, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -80,3 +80,4 @@ MonoBehaviour:
   fireRate: 0.1
   bulletPrefab: {fileID: 64639599016662565, guid: c4008524617f113428b4f74de074576b, type: 3}
   firePoint: {fileID: 8878470201592789896}
+  bulletType: {fileID: 11400000, guid: d29ac6ae247c49b4baf6503ce40cf5fa, type: 2}

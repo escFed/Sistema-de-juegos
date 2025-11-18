@@ -8,6 +8,8 @@ public abstract class Weapon : MonoBehaviour
     public GameObject bulletPrefab;
     public Transform firePoint;
 
+    public BulletType bulletType;
+
     protected IShoot shootStrategy;
     protected float lastShotTime;
 
@@ -17,7 +19,7 @@ public abstract class Weapon : MonoBehaviour
             return;
 
         lastShotTime = Time.time;
-        shootStrategy?.Shoot(firePoint, bulletPrefab);
+        shootStrategy.Shoot(firePoint, bulletType);
     }
 }
 

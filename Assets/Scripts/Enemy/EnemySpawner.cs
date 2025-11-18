@@ -55,16 +55,19 @@ public class EnemySpawner : MonoBehaviour
         if (enemy != null)
         {
             aliveEnemies.Add(enemy);
-            var eh = enemy.GetComponent<EnemyHealth>();
-            eh.OnDeath += (h) => OnEnemyDeath(h.GetComponent<Enemy>());
+
+            enemy.GetComponent<EnemyHealth>().OnDeath += (h) =>
+            {
+                aliveEnemies.Remove(enemy);
+            };
         }
     }
 
 
-    private void OnEnemyDeath(Enemy enemy)
-    {
-        aliveEnemies.Remove(enemy);
-    }
+    //private void OnEnemyDeath(Enemy enemy)
+    //{
+    //    aliveEnemies.Remove(enemy);
+    //}
 }
 
 

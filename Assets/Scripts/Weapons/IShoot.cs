@@ -2,6 +2,8 @@ using UnityEngine;
 
 public interface IShoot
 {
-    void Shoot(Transform firePoint, GameObject bulletPrefab);
+    void Shoot(Transform firePoint, BulletType bulletType);
 }
+
+
 

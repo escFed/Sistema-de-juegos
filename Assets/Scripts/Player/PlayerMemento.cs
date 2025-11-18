@@ -5,23 +5,36 @@ public class PlayerMemento
 {
     public Vector3 position;
     public float health;
+
+    public string equippedWeaponName;
+    public int level;
+    public int experience;
 }
 
 public static class PlayerMemory
 {
-    public static PlayerMemento Save(Player player)
+    private const string saveKey = "Player_Memento";
+
+    public static void Save(PlayerMemento memento)
     {
-        return new PlayerMemento
-        {
-            position = player.transform.position,
-            health = player.Health.CurrentHealth
-        };
+        string json = JsonUtility.ToJson(memento);
+        PlayerPrefs.SetString(saveKey, json);
+        PlayerPrefs.Save();
     }
 
-    public static void Load(Player player, PlayerMemento memento)
+    public static PlayerMemento Load()
     {
-        player.transform.position = memento.position;
-        player.Health.Heal(memento.health - player.Health.CurrentHealth);
+        if (PlayerPrefs.HasKey(saveKey))
+        {
+            string json = PlayerPrefs.GetString(saveKey);
+            return JsonUtility.FromJson<PlayerMemento>(json);
+        }
+        return null;
     }
+
+    public static void Clear()
+    {
+        PlayerPrefs.DeleteKey(saveKey);
+    } 
 }
 

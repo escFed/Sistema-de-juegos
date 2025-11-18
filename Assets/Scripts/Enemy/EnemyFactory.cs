@@ -11,11 +11,14 @@ public class EnemyFactory
         }
 
         GameObject obj = Object.Instantiate(type.prefab, position, Quaternion.identity);
+
         Enemy enemy = obj.GetComponent<Enemy>();
+        EnemyHealth health = obj.GetComponent<EnemyHealth>();
 
         if (enemy != null)
         {
             enemy.typeData = type;
+            health.typeData = type;
         }
 
         return enemy;

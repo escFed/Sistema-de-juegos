@@ -8,6 +8,11 @@ public class Shotgun : Weapon
         weaponName = "Shotgun";
         fireRate = 1.0f;
     }
+
+    public override void Shoot()
+    {
+        base.Shoot();
+    }
 }
 
 

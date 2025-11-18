@@ -1,14 +1,22 @@
 using UnityEngine;
 
-public class PlayerHealth : Health
+public class PlayerHealth : HealthManager
 {
+    public PlayerData data;
+
+    private void Start()
+    {
+        Initialize(data.maxHealth);
+    }
+
     protected override void Die()
     {
-        Debug.Log("Jugador murió");
+        base.Die();
 
-        base.Die(); 
         GameManager.Instance.ChangeState(GameManager.GameState.Lose);
+
     }
 }
+
 
 

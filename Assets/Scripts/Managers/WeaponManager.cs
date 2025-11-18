@@ -18,11 +18,10 @@ public class WeaponManager : MonoBehaviour
     private int currentWeaponIndex = 0;
     private Weapon currentWeapon;
 
-    private InputSystem_Actions input;
+    public event System.Action<Weapon> OnWeaponChanged;
 
     private void Awake()
     {
-        input = new InputSystem_Actions();
 
         if (Instance != null && Instance != this)
         {
@@ -32,20 +31,6 @@ public class WeaponManager : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
-    }
-
-    private void OnEnable()
-    {
-        input.Enable();
-        input.Player.SwitchWeapon.performed += OnSwitchWeapon;
-        input.Player.Attack.performed += ctx => Shoot();
-    }
-
-    private void OnDisable()
-    {
-        input.Player.SwitchWeapon.performed -= OnSwitchWeapon;
-        input.Player.Attack.performed -= ctx => Shoot();
-        input.Disable();
     }
 
     private void Start()
@@ -77,10 +62,10 @@ public class WeaponManager : MonoBehaviour
         currentWeapon = weapons[index];
         currentWeapon.gameObject.SetActive(true);
 
-        Debug.Log($"[WeaponManager] Arma equipada: {currentWeapon.weaponName}");
+        OnWeaponChanged?.Invoke(currentWeapon);
     }
 
-    private void OnSwitchWeapon(InputAction.CallbackContext ctx)
+    public void SwitchWeapon()
     {
         currentWeaponIndex = (currentWeaponIndex + 1) % weapons.Count;
         EquipWeapon(currentWeaponIndex);

@@ -1,31 +1,90 @@
 using UnityEngine;
 
-public class Bullet : MonoBehaviour
+public class Bullet : MonoBehaviour, IPoolable
 {
-    public float speed = 10f;
-    public float damage = 25f;
-    public float lifetime = 2f;
+    private BulletPool pool;
+
+    private float speed;
+    private float damage;
+    private float lifetime;
+
+    private float timer;
     private Vector2 direction;
 
-    public void SetDirection(Vector2 dir)
+    private SpriteRenderer sr;
+
+    private BulletType type;
+
+    private void Awake()
     {
-        direction = dir.normalized;
-        Destroy(gameObject, lifetime);
+        sr = GetComponent<SpriteRenderer>();
     }
 
-    void Update()
+    public void Init(BulletPool owner)
+    {
+        pool = owner;
+    }
+
+    public void ApplyType(BulletType bulletType)
+    {
+        if (bulletType == null)
+        {
+            Debug.LogError("[Bullet] BulletType == NULL en ApplyType, revisá el arma!");
+            return;
+        }
+
+        type = bulletType;
+
+        speed = type.speed;
+        damage = type.damage;
+        lifetime = type.lifetime;
+
+        if (sr != null)
+        {
+            sr.sprite = type.sprite;
+        }
+    }
+
+    public void OnSpawn()
+    {
+        timer = 0f;
+        gameObject.SetActive(true);
+    }
+
+    public void OnDespawn()
+    {
+        gameObject.SetActive(false);
+    }
+
+    public void Shoot(Vector2 dir)
+    {
+        direction = dir.normalized;
+    }
+
+    private void Update()
     {
         transform.position += (Vector3)direction * speed * Time.deltaTime;
+
+        timer += Time.deltaTime;
+        if (timer >= lifetime)
+            pool.ReturnToPool(this);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        Health health = collision.GetComponent<Health>();
+        HealthManager health = collision.GetComponent<HealthManager>();
         if (health != null)
         {
             health.TakeDamage(damage);
-            Destroy(gameObject);
         }
-    }
 
+        if (type.hitEffectPrefab != null)
+        {
+            Instantiate(type.hitEffectPrefab, transform.position, Quaternion.identity);
+        }
+
+        pool.ReturnToPool(this);
+    }
 }
+
+

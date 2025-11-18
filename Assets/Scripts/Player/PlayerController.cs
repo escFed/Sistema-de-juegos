@@ -13,9 +13,11 @@ public class PlayerController : MonoBehaviour
     private InputSystem_Actions input;
 
     public bool IsMoving => moveInput != Vector2.zero;
+    public static PlayerController Instance { get; private set; }
 
     private void Awake()
     {
+        Instance = this;
         rb = GetComponent<Rigidbody2D>();
         input = new InputSystem_Actions();
     }
@@ -23,18 +25,42 @@ public class PlayerController : MonoBehaviour
     private void OnEnable()
     {
         input.Enable();
-        input.Player.Move.performed += ctx => moveInput = ctx.ReadValue<Vector2>();
-        input.Player.Move.canceled += ctx => moveInput = Vector2.zero;
-        input.Player.Attack.performed += ctx => WeaponManager.Instance.Shoot();
+        input.Player.Move.performed += OnMove;
+        input.Player.Move.canceled += OnMoveCancel;
+        input.Player.Attack.performed += OnAttack;
+        input.Player.SwitchWeapon.performed += OnSwitchWeapon;
     }
 
     private void OnDisable()
     {
-        input.Player.Move.performed -= ctx => moveInput = ctx.ReadValue<Vector2>();
-        input.Player.Move.canceled -= ctx => moveInput = Vector2.zero;
-        input.Player.Attack.performed -= ctx => WeaponManager.Instance.Shoot();
+        input.Player.Move.performed -= OnMove;
+        input.Player.Move.canceled -= OnMoveCancel;
+        input.Player.Attack.performed -= OnAttack;
+        input.Player.SwitchWeapon.performed -= OnSwitchWeapon;
+
         input.Disable();
     }
+
+    private void OnMove(InputAction.CallbackContext ctx)
+    {
+        moveInput = ctx.ReadValue<Vector2>();
+    }
+
+    private void OnMoveCancel(InputAction.CallbackContext ctx)
+    {
+        moveInput = Vector2.zero;
+    }
+
+    private void OnAttack(InputAction.CallbackContext ctx)
+    {
+        WeaponManager.Instance.Shoot();
+    }
+
+    private void OnSwitchWeapon(InputAction.CallbackContext ctx)
+    {
+        WeaponManager.Instance.SwitchWeapon();
+    }
+
 
     private void FixedUpdate()
     {
@@ -49,6 +75,11 @@ public class PlayerController : MonoBehaviour
             float angle = Mathf.Atan2(aimDirection.y, aimDirection.x) * Mathf.Rad2Deg - 90f;
             aimPivot.rotation = Quaternion.Euler(0, 0, angle);
         }
+    }
+
+    public void SetMoveSpeed(float value)
+    {
+        moveSpeed = value;
     }
 }
 

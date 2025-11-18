@@ -2,12 +2,13 @@ using UnityEngine;
 
 public class AutoShot : IShoot
 {
-    public void Shoot(Transform firePoint, GameObject bulletPrefab)
+    public void Shoot(Transform firePoint, BulletType bulletType)
     {
-        GameObject bullet = Object.Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
-        Rigidbody2D rb = bullet.GetComponent<Rigidbody2D>();
-        if (rb != null)
-            rb.linearVelocity = firePoint.up * 18f;
+        Bullet b = BulletPool.Instance.GetBullet(bulletType);
+        b.transform.position = firePoint.position;
+        b.transform.rotation = firePoint.rotation;
+
+        b.Shoot(firePoint.up);
     }
 }
 
