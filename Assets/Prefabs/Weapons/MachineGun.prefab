@@ -76,8 +76,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6573ffdccd7159d4cac970cf6a771f1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  weaponName: MachineGun
-  fireRate: 0.1
-  bulletPrefab: {fileID: 64639599016662565, guid: c4008524617f113428b4f74de074576b, type: 3}
+  description: {fileID: 11400000, guid: 836ded8160805544d8270bdb37a0329e, type: 2}
   firePoint: {fileID: 8878470201592789896}
-  bulletType: {fileID: 11400000, guid: d29ac6ae247c49b4baf6503ce40cf5fa, type: 2}

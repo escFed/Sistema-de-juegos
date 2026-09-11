@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 [System.Serializable]
@@ -9,6 +10,7 @@ public class PlayerMemento
     public string equippedWeaponName;
     public int level;
     public int experience;
+    public List<UpgradeStack> upgradeStacks = new List<UpgradeStack>();
 }
 
 public static class PlayerMemory
@@ -35,6 +37,6 @@ public static class PlayerMemory
     public static void Clear()
     {
         PlayerPrefs.DeleteKey(saveKey);
-    } 
+    }
 }
 

@@ -11,8 +11,8 @@ public abstract class HealthManager : MonoBehaviour
 
     protected void Initialize(float maxHealth)
     {
-        MaxHealth = maxHealth;
-        CurrentHealth = maxHealth;
+        MaxHealth = Mathf.Max(1f, maxHealth);
+        CurrentHealth = MaxHealth;
 
         OnHealthChanged?.Invoke(CurrentHealth / MaxHealth);
     }
@@ -28,7 +28,31 @@ public abstract class HealthManager : MonoBehaviour
 
     public void TakeDamage(float amount)
     {
+        if (amount <= 0f)
+            return;
+
         SetCurrentHealth(CurrentHealth - amount);
+    }
+
+    public void Heal(float amount)
+    {
+        if (amount <= 0f || CurrentHealth <= 0f)
+            return;
+
+        SetCurrentHealth(CurrentHealth + amount);
+    }
+
+    public void IncreaseMaxHealth(float amount, bool healByAddedAmount)
+    {
+        if (amount <= 0f)
+            return;
+
+        MaxHealth += amount;
+
+        if (healByAddedAmount)
+            CurrentHealth = Mathf.Min(MaxHealth, CurrentHealth + amount);
+
+        OnHealthChanged?.Invoke(CurrentHealth / MaxHealth);
     }
 
     protected virtual void Die()

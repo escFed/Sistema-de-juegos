@@ -51,7 +51,7 @@ public class Player : MonoBehaviour
 
     private void HandlePlayerDeath(HealthManager h)
     {
-        GameManager.Instance.ChangeState(GameManager.GameState.Lose);
+        GameManager.Instance.ChangeState(GameState.Lose);
     }
 
     private void HandleHealthChanged(float percentage)
@@ -70,24 +70,35 @@ public class Player : MonoBehaviour
 
     public PlayerMemento CreateMemento()
     {
+        PlayerProgress progress = GetComponent<PlayerProgress>();
+        UpgradeController upgrades = GetComponent<UpgradeController>();
+
         return new PlayerMemento
         {
             position = transform.position,
             health = Health.CurrentHealth,
             equippedWeaponName = data.equippedWeaponName,
-            level = data.level,
-            experience = data.experience
+            level = progress != null ? progress.Level : 1,
+            experience = progress != null ? progress.CurrentExperience : 0,
+            upgradeStacks = upgrades != null ? upgrades.CaptureUpgradeStacks() : new System.Collections.Generic.List<UpgradeStack>()
         };
     }
 
     public void RestoreMemento(PlayerMemento m)
     {
         transform.position = m.position;
-        Health.SetCurrentHealth(m.health);
 
         data.equippedWeaponName = m.equippedWeaponName;
-        data.level = m.level;
-        data.experience = m.experience;
+
+        PlayerProgress progress = GetComponent<PlayerProgress>();
+        if (progress != null)
+            progress.RestoreProgress(m.level, m.experience);
+
+        UpgradeController upgrades = GetComponent<UpgradeController>();
+        if (upgrades != null)
+            upgrades.RestoreUpgradeStacks(m.upgradeStacks);
+
+        Health.SetCurrentHealth(m.health);
     }
 }
 

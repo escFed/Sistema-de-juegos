@@ -6,6 +6,13 @@ public class PlayerHealth : HealthManager
 
     private void Start()
     {
+        if (data == null)
+        {
+            Debug.LogError("[PlayerHealth] No hay PlayerData asignado.", this);
+            Initialize(100f);
+            return;
+        }
+
         Initialize(data.maxHealth);
     }
 
@@ -13,7 +20,7 @@ public class PlayerHealth : HealthManager
     {
         base.Die();
 
-        GameManager.Instance.ChangeState(GameManager.GameState.Lose);
+        GameManager.Instance.ChangeState(GameState.Lose);
 
     }
 }

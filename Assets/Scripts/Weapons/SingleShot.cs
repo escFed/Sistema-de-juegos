@@ -2,13 +2,13 @@ using UnityEngine;
 
 public class SingleShot : IShoot
 {
-    public void Shoot(Transform firePoint, BulletType bulletType)
+    public void Shoot(Transform firePoint, BulletType bulletType, float damageMultiplier)
     {
-        Bullet b = BulletPool.Instance.GetBullet(bulletType);
-        b.transform.position = firePoint.position;
-        b.transform.rotation = firePoint.rotation;
+        Bullet bullet = BulletPool.Instance.GetBullet(bulletType, damageMultiplier);
+        bullet.transform.position = firePoint.position;
+        bullet.transform.rotation = firePoint.rotation;
 
-        b.Shoot(firePoint.up);
+        bullet.Shoot(firePoint.up);
     }
 }
 

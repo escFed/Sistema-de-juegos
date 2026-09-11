@@ -11,20 +11,28 @@ public class MusicSystem
         library = lib;
     }
 
-    public void Play(SoundType type)
+    public bool Play(SoundType type)
     {
-        var data = library.Get(type);
-        if (data == null) return;
+        if (!library.TryGet(type, out SoundData data))
+        {
+            Debug.LogWarning($"[MusicSystem] La musica {type} no esta configurada en la biblioteca.");
+            return false;
+        }
 
-        source.clip = data.clip;
-        source.volume = data.volume;
+        if (source.clip == data.Clip && source.isPlaying)
+            return true;
+
+        source.clip = data.Clip;
+        source.volume = data.Volume;
         source.loop = true;
         source.Play();
+        return true;
     }
 
     public void Stop()
     {
         source.Stop();
+        source.clip = null;
     }
 }
 

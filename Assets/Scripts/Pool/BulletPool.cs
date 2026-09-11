@@ -32,13 +32,13 @@ public class BulletPool : MonoBehaviour
         return bullet;
     }
 
-    public Bullet GetBullet(BulletType type)
+    public Bullet GetBullet(BulletType type, float damageMultiplier = 1f)
     {
         if (pool.Count == 0)
             CreateNewBullet();
 
         Bullet b = pool.Dequeue();
-        b.ApplyType(type);
+        b.ApplyType(type, damageMultiplier);
         b.OnSpawn();
         return b;
     }

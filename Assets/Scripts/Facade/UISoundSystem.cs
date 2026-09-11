@@ -11,12 +11,16 @@ public class UISoundSystem
         library = lib;
     }
 
-    public void Play(SoundType type)
+    public bool Play(SoundType type)
     {
-        var data = library.Get(type);
-        if (data == null) return;
+        if (!library.TryGet(type, out SoundData data))
+        {
+            Debug.LogWarning($"[UISoundSystem] El sonido {type} no esta configurado en la biblioteca.");
+            return false;
+        }
 
-        source.PlayOneShot(data.clip, data.volume);
+        source.PlayOneShot(data.Clip, data.Volume);
+        return true;
     }
 }
 

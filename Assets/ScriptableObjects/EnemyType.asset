@@ -17,4 +17,6 @@ MonoBehaviour:
   moveSpeed: 3
   damage: 20
   scoreValue: 100
+  experienceReward: 25
+  experienceCount: {fileID: 11400000, guid: 87707dba96661564d917a764d953d59a, type: 2}
   prefab: {fileID: 7966338308220647003, guid: 59ece2b34f43a4b48bbd936b2d7e9b98, type: 3}

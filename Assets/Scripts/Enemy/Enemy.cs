@@ -23,7 +23,18 @@ public class Enemy : MonoBehaviour
 
     private void HandleDeath(HealthManager h)
     {
+        if (typeData.experienceCount != null)
+            typeData.experienceCount.Raise(typeData.experienceReward);
+        else
+            Debug.LogWarning($"[Enemy] {typeData.enemyName} no tiene un canal de experiencia asignado.", this);
+
         Debug.Log("[Enemy] destruido");
+    }
+
+    private void OnDestroy()
+    {
+        if (health != null)
+            health.OnDeath -= HandleDeath;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

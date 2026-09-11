@@ -8,9 +8,11 @@ public class PlayerController : MonoBehaviour
 
     [SerializeField] private float moveSpeed = 5f;
     [SerializeField] private Transform aimPivot;
+    [SerializeField] private Transform playerVisual;
 
     private Rigidbody2D rb;
     private InputSystem_Actions input;
+    private Camera mainCamera;
 
     public bool IsMoving => moveInput != Vector2.zero;
     public static PlayerController Instance { get; private set; }
@@ -20,6 +22,7 @@ public class PlayerController : MonoBehaviour
         Instance = this;
         rb = GetComponent<Rigidbody2D>();
         input = new InputSystem_Actions();
+        mainCamera = Camera.main;
     }
 
     private void OnEnable()
@@ -27,7 +30,6 @@ public class PlayerController : MonoBehaviour
         input.Enable();
         input.Player.Move.performed += OnMove;
         input.Player.Move.canceled += OnMoveCancel;
-        input.Player.Attack.performed += OnAttack;
         input.Player.SwitchWeapon.performed += OnSwitchWeapon;
     }
 
@@ -35,7 +37,6 @@ public class PlayerController : MonoBehaviour
     {
         input.Player.Move.performed -= OnMove;
         input.Player.Move.canceled -= OnMoveCancel;
-        input.Player.Attack.performed -= OnAttack;
         input.Player.SwitchWeapon.performed -= OnSwitchWeapon;
 
         input.Disable();
@@ -51,30 +52,42 @@ public class PlayerController : MonoBehaviour
         moveInput = Vector2.zero;
     }
 
-    private void OnAttack(InputAction.CallbackContext ctx)
-    {
-        WeaponManager.Instance.Shoot();
-    }
-
     private void OnSwitchWeapon(InputAction.CallbackContext ctx)
     {
         WeaponManager.Instance.SwitchWeapon();
     }
 
-
     private void FixedUpdate()
     {
         rb.linearVelocity = moveInput * moveSpeed;
+    }
+
+    private void Update()
+    {
+        if (Mouse.current == null)
+            return;
+
+        if (mainCamera == null)
+            mainCamera = Camera.main;
+
+        if (mainCamera == null)
+            return;
 
         Vector2 mousePos = Mouse.current.position.ReadValue();
-        Vector2 worldPos = Camera.main.ScreenToWorldPoint(mousePos);
-        aimDirection = (worldPos - (Vector2)transform.position).normalized;
+        Vector2 worldPos = mainCamera.ScreenToWorldPoint(mousePos);
+        Vector2 direction = worldPos - (Vector2)transform.position;
+
+        if (direction.sqrMagnitude <= Mathf.Epsilon)
+            return;
+
+        aimDirection = direction.normalized;
+        float lookAngle = Mathf.Atan2(aimDirection.y, aimDirection.x) * Mathf.Rad2Deg;
+
+        if (playerVisual != null)
+            playerVisual.rotation = Quaternion.Euler(0f, 0f, lookAngle);
 
         if (aimPivot != null)
-        {
-            float angle = Mathf.Atan2(aimDirection.y, aimDirection.x) * Mathf.Rad2Deg - 90f;
-            aimPivot.rotation = Quaternion.Euler(0, 0, angle);
-        }
+            aimPivot.rotation = Quaternion.Euler(0f, 0f, lookAngle - 90f);
     }
 
     public void SetMoveSpeed(float value)

@@ -1,0 +1,864 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RepoGit\\Sistema-de-juegos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\managers\\healthmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\healthmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\managers\\levelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\levelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\exp\\experiencecount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp\\experiencecount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\exp\\upgradecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp\\upgradecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\enemy\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\exp\\upgradecatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp\\upgradecatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|d:\\repogit\\sistema-de-juegos\\assets\\scripts\\managers\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\player\\playerprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\player\\playermemento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playermemento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\player\\playerdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\exp\\weaponupgradeid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp\\weaponupgradeid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\exp\\upgradeid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp\\upgradeid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\exp\\upgradecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp\\upgradecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\managers\\weaponmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\weaponmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\managers\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|d:\\repogit\\sistema-de-juegos\\assets\\scripts\\ui\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|d:\\repogit\\sistema-de-juegos\\assets\\scripts\\ui\\endgameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\endgameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\ui\\upgradeselectionui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\upgradeselectionui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\weaponid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\weaponid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|d:\\repogit\\sistema-de-juegos\\assets\\scripts\\facade\\uisoundsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\facade\\uisoundsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|d:\\repogit\\sistema-de-juegos\\assets\\scripts\\facade\\soundlibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\facade\\soundlibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|d:\\repogit\\sistema-de-juegos\\assets\\scripts\\facade\\soundfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\facade\\soundfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|d:\\repogit\\sistema-de-juegos\\assets\\scripts\\facade\\musicdirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\facade\\musicdirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\facade\\sounddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\facade\\sounddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\facade\\sfxsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\facade\\sfxsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\facade\\musicsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\facade\\musicsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\ui\\playerhealthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\playerhealthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\player\\playerupgrade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerupgrade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\spreadshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\spreadshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\singleshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\singleshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\ishoot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\ishoot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\pool\\bulletpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pool\\bulletpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\exp\\upgradetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp\\upgradetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\exp\\upgradestack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp\\upgradestack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\player\\playerstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\enemy\\enemytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\enemy\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\shotgun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\shotgun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\pistol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\pistol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\machinegun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\machinegun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\weapons\\autoshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapons\\autoshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\ui\\uiweapondisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\uiweapondisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|D:\\RepoGit\\Sistema-de-juegos\\assets\\scripts\\managers\\firecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81257D-9B4A-C5E0-EF56-E9DF13F736B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\firecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\ShootState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player\\ShootState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\MoveState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player\\MoveState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Health.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\Health.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\Health.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\Health.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\Health.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:51:13.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlayerMemento.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerMemento.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerMemento.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerMemento.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerMemento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:17:39.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerProgress.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerProgress.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerProgress.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerProgress.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerProgress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:22:37.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\GameManager.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\GameManager.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T23:48:01.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HealthManager.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\HealthManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\HealthManager.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\HealthManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\HealthManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T18:22:03.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LevelController.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\LevelController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\LevelController.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\LevelController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\LevelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T03:25:24.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExperienceCount.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\ExperienceCount.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Exp\\ExperienceCount.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\ExperienceCount.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Exp\\ExperienceCount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T15:51:18.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpgradeCatalog.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeCatalog.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Exp\\UpgradeCatalog.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeCatalog.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Exp\\UpgradeCatalog.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:49:54.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpgradeContext.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeContext.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Exp\\UpgradeContext.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeContext.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Exp\\UpgradeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:15:34.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnemySpawner.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Enemy\\EnemySpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemySpawner.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Enemy\\EnemySpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemySpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T23:09:20.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlayerHealth.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T18:47:22.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PlayerData.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerData.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:17:10.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerController.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T18:36:30.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Player.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\Player.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:11:55.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeaponUpgradeID.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\WeaponUpgradeID.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Exp\\WeaponUpgradeID.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\WeaponUpgradeID.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Exp\\WeaponUpgradeID.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T18:10:18.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpgradeID.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeID.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Exp\\UpgradeID.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeID.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Exp\\UpgradeID.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:17:32.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpgradeController.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Exp\\UpgradeController.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Exp\\UpgradeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:57:31.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WeaponManager.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\WeaponManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\WeaponManager.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\WeaponManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\WeaponManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T21:39:02.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\GameState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\GameState.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\GameState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\GameState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T23:48:32.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\MainMenu.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:50:12.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EndGameUI.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\EndGameUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\EndGameUI.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\EndGameUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\EndGameUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:50:13.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpgradeSelectionUI.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\UpgradeSelectionUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\UpgradeSelectionUI.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\UpgradeSelectionUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\UpgradeSelectionUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T18:19:49.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "WeaponID.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\WeaponID.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\WeaponID.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\WeaponID.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\WeaponID.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T21:12:05.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\Weapon.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\Weapon.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\Weapon.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\Weapon.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T21:42:14.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UISoundSystem.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\UISoundSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Facade\\UISoundSystem.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\UISoundSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Facade\\UISoundSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:59:41.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SoundLibrary.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\SoundLibrary.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Facade\\SoundLibrary.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\SoundLibrary.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Facade\\SoundLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:58:57.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SoundFacade.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\SoundFacade.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Facade\\SoundFacade.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\SoundFacade.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Facade\\SoundFacade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:56:20.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MusicDirector.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\MusicDirector.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Facade\\MusicDirector.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\MusicDirector.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Facade\\MusicDirector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:56:55.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SFXSystem.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\SFXSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Facade\\SFXSystem.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\SFXSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Facade\\SFXSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:54:24.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PlayerHealthBar.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\PlayerHealthBar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\PlayerHealthBar.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\PlayerHealthBar.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\PlayerHealthBar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T03:20:56.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MusicSystem.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\MusicSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Facade\\MusicSystem.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\MusicSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Facade\\MusicSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:52:08.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SoundData.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\SoundData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Facade\\SoundData.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Facade\\SoundData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Facade\\SoundData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:55:08.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PlayerUpgrade.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerUpgrade.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerUpgrade.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerUpgrade.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerUpgrade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:48:38.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IShoot.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\IShoot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\IShoot.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\IShoot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\IShoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T19:09:40.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\Bullet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\Bullet.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\Bullet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\Bullet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T18:52:17.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BulletPool.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Pool\\BulletPool.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Pool\\BulletPool.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Pool\\BulletPool.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Pool\\BulletPool.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T18:49:03.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SingleShot.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\SingleShot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\SingleShot.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\SingleShot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\SingleShot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T19:10:04.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SpreadShot.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\SpreadShot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\SpreadShot.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\SpreadShot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\SpreadShot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T19:10:40.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PlayerStats.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerStats.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerStats.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\PlayerStats.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerStats.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:16:28.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UpgradeType.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeType.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Exp\\UpgradeType.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeType.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Exp\\UpgradeType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T18:07:25.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpgradeStack.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeStack.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Exp\\UpgradeStack.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Exp\\UpgradeStack.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Exp\\UpgradeStack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:19:03.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EnemyType.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Enemy\\EnemyType.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyType.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Enemy\\EnemyType.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T15:52:38.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Enemy\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Enemy\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T14:57:42.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AutoShot.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\AutoShot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\AutoShot.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\AutoShot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\AutoShot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T22:22:01.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UIWeaponDisplay.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\UIWeaponDisplay.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\UIWeaponDisplay.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\UI\\UIWeaponDisplay.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\UIWeaponDisplay.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAFUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T18:41:26.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Shotgun.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\Shotgun.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\Shotgun.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\Shotgun.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\Shotgun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T18:40:46.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Pistol.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\Pistol.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\Pistol.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\Pistol.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\Pistol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T18:40:29.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "MachineGun.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\MachineGun.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapons\\MachineGun.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Weapons\\MachineGun.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapons\\MachineGun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T18:39:51.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ShootState.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\ShootState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\ShootState.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\ShootState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\ShootState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T18:38:01.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "MoveState.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\MoveState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\MoveState.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Player\\MoveState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\MoveState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T18:35:45.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "FireController.cs",
+              "DocumentMoniker": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\FireController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\FireController.cs",
+              "ToolTip": "D:\\RepoGit\\Sistema-de-juegos\\Assets\\Scripts\\Managers\\FireController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\FireController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T21:36:06.63Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,17 +1,8 @@
-using UnityEngine;
-
 public class Shotgun : Weapon
 {
-    private void Awake()
+    protected override IShoot CreateShotStrategy()
     {
-        shootStrategy = new SpreadShot();
-        weaponName = "Shotgun";
-        fireRate = 1.0f;
-    }
-
-    public override void Shoot()
-    {
-        base.Shoot();
+        return new SpreadShot();
     }
 }
 

@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 
 public class Bullet : MonoBehaviour, IPoolable
 {
@@ -25,18 +25,18 @@ public class Bullet : MonoBehaviour, IPoolable
         pool = owner;
     }
 
-    public void ApplyType(BulletType bulletType)
+    public void ApplyType(BulletType bulletType, float damageMultiplier = 1f)
     {
         if (bulletType == null)
         {
-            Debug.LogError("[Bullet] BulletType == NULL en ApplyType, revisá el arma!");
+            Debug.LogError("[Bullet] BulletType == NULL en ApplyType, revisï¿½ el arma!");
             return;
         }
 
         type = bulletType;
 
         speed = type.speed;
-        damage = type.damage;
+        damage = type.damage * Mathf.Max(0f, damageMultiplier);
         lifetime = type.lifetime;
 
         if (sr != null)
@@ -72,6 +72,9 @@ public class Bullet : MonoBehaviour, IPoolable
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        if (collision.GetComponentInParent<Bullet>() != null)
+            return;
+
         HealthManager health = collision.GetComponent<HealthManager>();
         if (health != null)
         {
@@ -86,5 +89,3 @@ public class Bullet : MonoBehaviour, IPoolable
         pool.ReturnToPool(this);
     }
 }
-
-

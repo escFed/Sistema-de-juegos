@@ -6,9 +6,27 @@ public class UIWeaponDisplay : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI weaponText;
 
-    private void Start()
+    private WeaponManager weaponManager;
+    private Weapon observedWeapon;
+    private Coroutine initializationRoutine;
+
+    private void OnEnable()
     {
-        StartCoroutine(WaitForWeaponManager());
+        initializationRoutine = StartCoroutine(WaitForWeaponManager());
+    }
+
+    private void OnDisable()
+    {
+        if (initializationRoutine != null)
+        {
+            StopCoroutine(initializationRoutine);
+            initializationRoutine = null;
+        }
+
+        if (weaponManager != null)
+            weaponManager.OnWeaponChanged -= ObserveWeapon;
+
+        StopObservingWeapon();
     }
 
     private IEnumerator WaitForWeaponManager()
@@ -19,30 +37,56 @@ public class UIWeaponDisplay : MonoBehaviour
         // Esperar hasta que haya un arma equipada
         yield return new WaitUntil(() => WeaponManager.Instance.GetCurrentWeapon() != null);
 
-        // Suscribirse al evento
-        WeaponManager.Instance.OnWeaponChanged += UpdateWeaponName;
+        weaponManager = WeaponManager.Instance;
+        weaponManager.OnWeaponChanged += ObserveWeapon;
 
-        // Mostrar el arma inicial
-        UpdateWeaponName(WeaponManager.Instance.GetCurrentWeapon());
+        ObserveWeapon(weaponManager.GetCurrentWeapon());
+        initializationRoutine = null;
     }
 
-    public void UpdateWeaponName(Weapon weapon)
+    private void ObserveWeapon(Weapon weapon)
     {
+        StopObservingWeapon();
+        observedWeapon = weapon;
+
         if (weaponText == null)
         {
-            Debug.LogError("[UIWeaponDisplay] weaponText es NULL — asignalo en el inspector");
+            Debug.LogError("[UIWeaponDisplay] weaponText no esta asignado en el Inspector.", this);
             return;
         }
 
-        if (weapon == null)
+        if (observedWeapon == null)
         {
-            Debug.LogError("[UIWeaponDisplay] weapon es NULL al intentar actualizar UI");
+            weaponText.text = string.Empty;
             return;
         }
 
-        weaponText.text = weapon.weaponName;
+        observedWeapon.OnAmmoChanged += UpdateAmmo;
+        UpdateDisplay();
+    }
+
+    private void StopObservingWeapon()
+    {
+        if (observedWeapon != null)
+            observedWeapon.OnAmmoChanged -= UpdateAmmo;
+
+        observedWeapon = null;
+    }
+
+    private void UpdateAmmo(int currentAmmo, int magazineSize)
+    {
+        UpdateDisplay();
+    }
+
+    private void UpdateDisplay()
+    {
+        if (weaponText == null || observedWeapon == null)
+            return;
+
+        weaponText.text = $"{observedWeapon.DisplayName}\n{observedWeapon.CurrentAmmo}/{observedWeapon.MagazineSize}";
     }
 }
+
 
 
 

@@ -5,45 +5,60 @@ using UnityEngine;
 public class EnemySpawner : MonoBehaviour
 {
     [Header("Spawner Settings")]
-    public List<EnemyType> enemyTypes;
-    public int enemiesPerWave = 5;
-    public float spawnInterval = 1.5f;
-    public float waveDelay = 3f;
-    public int totalWaves = 3;
+    [SerializeField] private List<EnemyType> enemyTypes = new List<EnemyType>();
+    [SerializeField, Min(1)] private int enemiesPerWave = 5;
+    [SerializeField, Min(0.01f)] private float spawnInterval = 1.5f;
+    [SerializeField, Min(1f)] private float survivalDuration = 10f;
 
     [Header("Spawn Area")]
-    public Transform[] spawnPoints;
+    [SerializeField] private Transform[] spawnPoints;
 
     private EnemyFactory factory;
-    private List<Enemy> aliveEnemies = new List<Enemy>();
-
-    private int currentWave = 0;
 
     private void Start()
     {
-        factory = new EnemyFactory();
-        StartCoroutine(SpawnWaves());
-    }
-
-    private IEnumerator SpawnWaves()
-    {
-        for (int wave = 0; wave < totalWaves; wave++)
+        if (!HasValidConfiguration())
         {
-            currentWave = wave + 1;
-            Debug.Log($"[Spawner] Oleada {currentWave}/{totalWaves}");
-
-            for (int i = 0; i < enemiesPerWave; i++)
-            {
-                SpawnEnemy();
-                yield return new WaitForSeconds(spawnInterval);
-            }
-
-            yield return new WaitUntil(() => aliveEnemies.Count == 0);
-            yield return new WaitForSeconds(waveDelay);
+            enabled = false;
+            return;
         }
 
-        Debug.Log("[Spawner] Todas las oleadas completadas");
-        GameManager.Instance.ChangeState(GameManager.GameState.Win);
+        factory = new EnemyFactory();
+        StartCoroutine(RunSurvivalWaves());
+    }
+
+    private IEnumerator RunSurvivalWaves()
+    {
+        float endTime = Time.time + survivalDuration;
+        int currentWave = 0;
+
+        while (Time.time < endTime)
+        {
+            currentWave++;
+            Debug.Log($"[Spawner] Oleada {currentWave}");
+
+            for (int i = 0; i < enemiesPerWave && Time.time < endTime; i++)
+            {
+                SpawnEnemy();
+
+                float remainingTime = endTime - Time.time;
+                if (remainingTime > 0f)
+                {
+                    yield return new WaitForSeconds(Mathf.Min(spawnInterval, remainingTime));
+                }
+            }
+        }
+
+        Debug.Log($"[Spawner] Supervivencia completada tras {survivalDuration} segundos");
+
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.CompleteCurrentStage();
+        }
+        else
+        {
+            Debug.LogError("[Spawner] No se encontró un GameManager para completar el nivel.", this);
+        }
     }
 
     private void SpawnEnemy()
@@ -51,24 +66,41 @@ public class EnemySpawner : MonoBehaviour
         EnemyType type = enemyTypes[Random.Range(0, enemyTypes.Count)];
         Transform point = spawnPoints[Random.Range(0, spawnPoints.Length)];
 
-        Enemy enemy = factory.CreateEnemy(type, point.position);
-        if (enemy != null)
-        {
-            aliveEnemies.Add(enemy);
-
-            enemy.GetComponent<EnemyHealth>().OnDeath += (h) =>
-            {
-                aliveEnemies.Remove(enemy);
-            };
-        }
+        factory.CreateEnemy(type, point.position);
     }
 
+    private bool HasValidConfiguration()
+    {
+        if (enemyTypes == null || enemyTypes.Count == 0)
+        {
+            Debug.LogError("[Spawner] Se requiere al menos un tipo de enemigo.", this);
+            return false;
+        }
 
-    //private void OnEnemyDeath(Enemy enemy)
-    //{
-    //    aliveEnemies.Remove(enemy);
-    //}
+        for (int i = 0; i < enemyTypes.Count; i++)
+        {
+            if (enemyTypes[i] == null)
+            {
+                Debug.LogError($"[Spawner] El tipo de enemigo en el índice {i} no está asignado.", this);
+                return false;
+            }
+        }
+
+        if (spawnPoints == null || spawnPoints.Length == 0)
+        {
+            Debug.LogError("[Spawner] Se requiere al menos un punto de aparición.", this);
+            return false;
+        }
+
+        for (int i = 0; i < spawnPoints.Length; i++)
+        {
+            if (spawnPoints[i] == null)
+            {
+                Debug.LogError($"[Spawner] El punto de aparición en el índice {i} no está asignado.", this);
+                return false;
+            }
+        }
+
+        return true;
+    }
 }
-
-
-

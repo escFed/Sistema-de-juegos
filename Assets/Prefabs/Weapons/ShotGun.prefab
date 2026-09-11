@@ -45,11 +45,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 38d328f499a382c4395c8ee527be4448, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  weaponName: ShotGun
-  fireRate: 1
-  bulletPrefab: {fileID: 64639599016662565, guid: c4008524617f113428b4f74de074576b, type: 3}
+  description: {fileID: 11400000, guid: 4e5f435c60fa109439c4349b38659e2c, type: 2}
   firePoint: {fileID: 531247645223911829}
-  bulletType: {fileID: 11400000, guid: 11ecd8552b34a7942a65300e28c41a80, type: 2}
 --- !u!1 &4396992042048317434
 GameObject:
   m_ObjectHideFlags: 0

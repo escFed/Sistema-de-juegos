@@ -7,10 +7,6 @@ public class PlayerData : ScriptableObject
     public float maxHealth = 100f;
     public float moveSpeed = 5f;
 
-    [Header("Progress")]
-    public int level = 1;
-    public int experience = 0;
-
     [Header("equipped weapon")]
     public string equippedWeaponName = "Pistol";
 

@@ -1,17 +1,8 @@
-using UnityEngine;
-
 public class Pistol : Weapon
 {
-    private void Awake()
+    protected override IShoot CreateShotStrategy()
     {
-        shootStrategy = new SingleShot();
-        weaponName = "Pistol";
-        fireRate = 0.4f;
-    }
-
-    public override void Shoot()
-    {
-        base.Shoot();
+        return new SingleShot();
     }
 }
 
